@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.4](https://github.com/Jmainguy/k8sDrainReport/compare/v1.0.3...v1.0.4) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** use shared Go workflows v2.1.2 ([2dc32ab](https://github.com/Jmainguy/k8sDrainReport/commit/2dc32ab50c60c70cb10b332d76ef2c1dc3f15d5b))
+
 ## [1.0.3](https://github.com/Jmainguy/k8sDrainReport/compare/v1.0.2...v1.0.3) (2026-12-07)
 
 
