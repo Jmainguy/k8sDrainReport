@@ -2,7 +2,7 @@ module github.com/jmainguy/k8sDrainReport
 
 go 1.27.0
 
-toolchain go1.27.1
+toolchain go1.27.4
 
 require (
 	k8s.io/apimachinery v0.37.3
