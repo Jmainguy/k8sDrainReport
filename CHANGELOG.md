@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.5](https://github.com/Jmainguy/k8sDrainReport/compare/v1.0.4...v1.0.5) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** refresh dependencies and release workflows ([fd75dd6](https://github.com/Jmainguy/k8sDrainReport/commit/fd75dd632291578e5948e11174b3ee236b71a692))
+
 ## [1.0.4](https://github.com/Jmainguy/k8sDrainReport/compare/v1.0.3...v1.0.4) (2026-12-07)
 
 
